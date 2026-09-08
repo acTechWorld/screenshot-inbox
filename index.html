@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f4ef" />
+    <meta name="theme-color" content="#f5f4ef" />
+    <meta name="description" content="A private, local-first inbox for screenshots you want to remember." />
+    <script>try{const t=localStorage.getItem("screenshot-inbox-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch{}</script>
+    <link rel="manifest" href="./inbox.webmanifest" />
+    <link rel="icon" href="./inbox-icon.svg" type="image/svg+xml" />
+    <title>Remember — Screenshot inbox</title>
+  </head>
+  <body>
+    <div id="inbox-root"></div>
+    <script type="module" src="./src/inbox-main.tsx"></script>
+  </body>
+</html>
